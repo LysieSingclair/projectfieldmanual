@@ -434,7 +434,7 @@
 >- 뭐더라...... **이니셜이 N, W, C** 였던가. - 액시어스 주민 1
 
 >[!grid|1]
->[[temple.webp]]
+>[[f4c/temple.webp]]
 ## 사원 (Temples)
 엔로스 각지에 운영되는 사원들. 가장 유명한 곳으로 헤어릭스버그 (Haericksburg) 의 '치유의 집 (House of Healing)' 과 프리 헤이븐의 '스톤 사원 (Stone Temple)' 등이 있다.
 

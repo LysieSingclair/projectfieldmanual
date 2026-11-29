@@ -4,17 +4,20 @@ description: 스타크래프트 II 야전교범의 콘텐츠 형식으로 다양
 tags:
     - digitalgarden
     - fieldmanual
+    - gundam
     - universalcentury
     - macross
     - superrobotwars
     - xanadu
     - ys
     - 야전교범
+    - 건담
     - 우주세기
     - 마크로스
     - 슈퍼로봇대전
     - 제나두
     - 이스
+    - ガンダム
     - 宇宙世紀
     - マクロス
     - スーパーロボット大戦
@@ -55,5 +58,5 @@ date: 2026-11-22
 
 #### [[Field Manual - 5. Xanadu|5. 자나두 편]]
 
-#### 6. 에스테리어 편 (추가 예정)
+#### [[Field Manual - 6. Esterior|6. 에스테리어 편 (추가 예정)]]
 

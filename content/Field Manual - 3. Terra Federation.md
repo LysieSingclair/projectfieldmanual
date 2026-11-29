@@ -47,15 +47,15 @@
 
 #### [[Field Manual - 3-11. Biographies (Tsentr Project, Isurugi)|11. 열전 (첸트르 프로젝트, 이스루기 중공업)]]
 
-#### [[Field Manual - 3-12. Einst, Dark Brain, Idearants|12. 열전 (아인스트, 다크브레인, 이데아란츠)]]
+#### [[Field Manual - 3-12. Biographies (Einst, Dark Brain, Idearants)|12. 열전 (아인스트, 다크브레인, 이데아란츠)]]
 
-#### [[Field Manual - 3-13. Zovorg, Ruina|13. 열전 (조보크 성간연합, 루이나)]]
+#### [[Field Manual - 3-13. Biographies (Zovorg, Ruina)|13. 열전 (조보크 성간연합, 루이나)]]
 
-#### [[Field Manual - 3-14. Chaojiren-Choukijin, Baral|14. 열전 (초기인, 바랄)]]
+#### [[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|14. 열전 (초기인, 바랄)]]
 
-#### [[Field Manual - 3-15. Ra Geas|15. 열전 (라 기아스)]]
+#### [[Field Manual - 3-15. Biographies (Ra Geas)|15. 열전 (라 기아스)]]
 
-#### [[Field Manual - 3-16. Traitors|16. 반역 열전]]
+#### [[Field Manual - 3-16. Biographies of Traitors|16. 반역 열전]]
 
 #### [[Field Manual - 3-17. The Steel Dragon|17. 강룡 전대]]
 

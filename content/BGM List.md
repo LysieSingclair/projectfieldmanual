@@ -55,3 +55,14 @@ BGM List
 |5-9|La Valse Pour Xanadu|Xanadu Next|
 |5-10|Devil Advent|Xanadu Next|
 |5-11|Ending|Xanadu (PC-88)|
+|6-1|Ys|Ys Dramatic Concert|
+|6-2|From the Town of Minea|Ys Dramatic Concert|
+|6-3|Preface of Something|Ys Dramatic Concert|
+|6-4|First Step Towards Wars|Ys Eternal|
+|6-5|Dreaming|Ys Eternal (MIDI, Arachno)
+|6-6|Battlefield|Ys Dramatic Concert|
+|6-7|Holders of Power|Ys Complete|
+|6-8|||
+|6-9|||
+|6-10|||
+|6-11|||

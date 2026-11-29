@@ -4,6 +4,21 @@ html {
 	font-size:13px;
 }
 
+/* 한 문단(p) 안에 이미지가 2개 이상 연달아 있을 때 작동 */
+p:has(> img + img),
+p:has(> .internal-embed + .internal-embed) {
+     display: flex;
+     justify-content: safe center; /* 이미지 묶음을 가로 가운데 정렬 */
+     align-items: center;     /* 이미지 높이가 다를 경우 세로 중앙 맞춤 (원치 않으면 flex-start) */
+     gap: 1px;
+}
+
+p:has(> img + img) img,
+p:has(> .internal-embed + .internal-embed) img {
+     width: auto;
+     max-width: none;
+}
+
 /* 콜아웃 기본 디자인 및 외부 여백 최소화 */
 .callout[data-callout="grid"] {
     background-color: transparent;
@@ -60,6 +75,9 @@ html {
 }
 .callout[data-callout="grid"][data-callout-metadata="14"] .callout-content {
     grid-template-columns: repeat(2, 1fr);
+}
+.callout[data-callout="grid"][data-callout-metadata="19"] .callout-content {
+    grid-template-columns: repeat(3, 1fr);
 }
 .callout[data-callout="grid"][data-callout-metadata="55"] .callout-content {
     grid-template-columns: repeat(5, 1fr);
@@ -163,6 +181,17 @@ html {
     padding: 0;
 }
 
+.callout[data-callout="grid"][data-callout-metadata="19"] img {
+    width: auto;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    object-position: center; /* 이미지의 정중앙을 기준으로 정렬 */
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
 .callout[data-callout="grid"][data-callout-metadata="55"] img {
     width: 100%;
     height: 100%;
@@ -193,6 +222,10 @@ html {
     aspect-ratio: auto; /* 원본 비율 그대로 유지 */
     max-width: 100%;
 }
+
+.callout[data-callout="center10"] { background: none !important; border: none !important; padding: 0 !important; }
+.callout[data-callout="center10"] .callout-title { display: none !important; }
+.callout[data-callout="center10"] img { width: 10% !important; margin: 0 auto !important; display: block !important; }
 
 .callout[data-callout="center50"] { background: none !important; border: none !important; padding: 0 !important; }
 .callout[data-callout="center50"] .callout-title { display: none !important; }

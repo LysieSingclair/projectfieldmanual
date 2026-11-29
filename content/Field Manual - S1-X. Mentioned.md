@@ -46,7 +46,7 @@
 - 연방군 오자와 - 발마에 의해 사이보그 개조 및 기동 병기와 일체화되어, 결국 동료에 의해 안식을 얻는다. (3-9)
 - 연방군 토니 - 바이크르의 비트 공격에 '벌집이 되어' 사망. ([[Field Manual - 3-9. Biographies (DC, Aerogaters)|3-9]])
 - 연방군 로니 - 셉투아긴트의 즈히루트 결정에 흡수당해 사망. ([[Field Manual - 3-9. Biographies (DC, Aerogaters)|3-9]])
-- 연방군 우츠미 - 남극 사태 당시 시로가네 반파의 여파로 사망. ([[Field Manual - 3-16. Traitors|3-16]])
+- 연방군 우츠미 - 남극 사태 당시 시로가네 반파의 여파로 사망. ([[Field Manual - 3-16. Biographies of Traitors|3-16]])
 - 연방군 리들리 - 퓨리의 가디소드 거점 파괴 때, 폭발에 휩쓸려 행방불명. ([[Field Manual - 3-18. Asakusa, Closing|3-18]])
 
 #### 생존자
@@ -59,25 +59,25 @@
 - 연구원 루스 - 연구소 내 카페에서 마리온에 대해 험담하다가..... ([[Field Manual - 3-8. Biographies (Terra Federation)|3-8]])
 - 연구원 레지널드 - 쿠스하의 '폐수'(?) 를 마셨다가...... ([[Field Manual - 3-8. Biographies (Terra Federation)|3-8]])
 - 연방군 릭 - 라다의 요가 강습 때문에 전신 근육통에 시달림. ([[Field Manual - 3-8. Biographies (Terra Federation)|3-8]])
-- 연방군 카즈키 - 글리트에게 빔의 사거리 내로 접근했다 덩굴에 당함. 이후, 풀려남. ([[Field Manual - 3-12. Einst, Dark Brain, Idearants|3-12]])
-- PT 왼팔이 (레프티) - 조종사 이름 불명. 그라시도우 류의 매스 드라이버 포에 의해 오른쪽 어깨 관절 강타당하여, 오른팔이 절단됨. ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 알폰스 - 엘잠 V. 브란슈타인의 코스모리온과 맞서다가 기체 격추 당함 ([[Field Manual - 3-7. Weapons, Technics|3-7]]) -> 레오나 거슈타인의 가리온과 맞서다가 기체가 반파 당함 ([[Field Manual - 3-9. Biographies (DC, Aerogaters)|3-9]]) -> 게스트의 라이그 게이오스와 맞서다가 드라이브 포에 맞아 기체의 모든 관절이 파손당하는 피해를 입음 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]]) -> 퓨리의 가디소드 거점 파괴 때, 리들리가 구해 줌. ([[Field Manual - 3-18. Asakusa, Closing|3-18]])
+- 연방군 카즈키 - 글리트에게 빔의 사거리 내로 접근했다 덩굴에 당함. 이후, 풀려남. ([[Field Manual - 3-12. Biographies (Einst, Dark Brain, Idearants)|3-12]])
+- PT 왼팔이 (레프티) - 조종사 이름 불명. 그라시도우 류의 매스 드라이버 포에 의해 오른쪽 어깨 관절 강타당하여, 오른팔이 절단됨. ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 알폰스 - 엘잠 V. 브란슈타인의 코스모리온과 맞서다가 기체 격추 당함 ([[Field Manual - 3-7. Weapons, Technics|3-7]]) -> 레오나 거슈타인의 가리온과 맞서다가 기체가 반파 당함 ([[Field Manual - 3-9. Biographies (DC, Aerogaters)|3-9]]) -> 게스트의 라이그 게이오스와 맞서다가 드라이브 포에 맞아 기체의 모든 관절이 파손당하는 피해를 입음 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]]) -> 퓨리의 가디소드 거점 파괴 때, 리들리가 구해 줌. ([[Field Manual - 3-18. Asakusa, Closing|3-18]])
 
 #### 언급
 - 연방군 우메다 - 후방 부대 병사. 부대에 감독관이 불시 방문, 휘케바인 관련 정보가 포함된 카탈로그를 회수하는 광경을 목도. ([[Field Manual - 3-2. Personal Troopers|3-2]])
 - 연방군 네모토 - 후방 부대 병사. 부대에 감독관이 불시 방문, 휘케바인 관련 정보가 포함된 카탈로그 를 회수하는 광경을 목도. ([[Field Manual - 3-2. Personal Troopers|3-2]])
 - 연방군 베니 - 마오 인더스트리의 할러윈 계획 발표 시, 신형 게슈펜스트를 두고 게슈펜스트 Mk-III 아니냐고 했다가, 마리온에게 눈총 받음. ([[Field Manual - 3-4. ATX, SRX|3-4]], [[Field Manual - 3-8. Biographies (Terra Federation)|3-8]])
 - 연방군 리들리 - 노먼 슬레이 관련 '고인 드립' 했다가 동료에게 질책 당함. ([[Field Manual - 3-8. Biographies (Terra Federation)|3-8]])
-- 연방군 ??? - 가로이카 멀리 차기 60 미터 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 브렌다 - 가로이카 멀리 차기 92 미터 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 앤디 - 가로이카 멀리 차기 20 미터 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 빌리 - 가로이카 멀리 차기 45 미터 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 데이비드 - 가로이카 멀리 차기 58 미터 ([[Field Manual - 3-13. Zovorg, Ruina|3-13]])
-- 연방군 ??? - 요기인 투포환 50 미터 ([[Field Manual - 3-14. Chaojiren-Choukijin, Baral|3-14]])
-- 연방군 제인 - 요기인 투포환 68 미터 ([[Field Manual - 3-14. Chaojiren-Choukijin, Baral|3-14]])
-- 연방군 제임스 - 요기인 투포환 48 미터 ([[Field Manual - 3-14. Chaojiren-Choukijin, Baral|3-14]])
-- 연방군 릭 - 요기인 투포환 80 미터 ([[Field Manual - 3-14. Chaojiren-Choukijin, Baral|3-14]])
-- 연방군 알폰스 - 요기인 투포환 5 미터 ('주머니' 가 아닌 '잉어' 던짐) ([[Field Manual - 3-14. Chaojiren-Choukijin, Baral|3-14]])
+- 연방군 ??? - 가로이카 멀리 차기 60 미터 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 브렌다 - 가로이카 멀리 차기 92 미터 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 앤디 - 가로이카 멀리 차기 20 미터 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 빌리 - 가로이카 멀리 차기 45 미터 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 데이비드 - 가로이카 멀리 차기 58 미터 ([[Field Manual - 3-13. Biographies (Zovorg, Ruina)|3-13]])
+- 연방군 ??? - 요기인 투포환 50 미터 ([[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|3-14]])
+- 연방군 제인 - 요기인 투포환 68 미터 ([[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|3-14]])
+- 연방군 제임스 - 요기인 투포환 48 미터 ([[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|3-14]])
+- 연방군 릭 - 요기인 투포환 80 미터 ([[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|3-14]])
+- 연방군 알폰스 - 요기인 투포환 5 미터 ('주머니' 가 아닌 '잉어' 던짐) ([[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|3-14]])
 
 #### 주기적 언급
 - 연방군 리들리 - 온갖 의미를 알 수 없는 발언으로 사람들을 당혹케하고, 눈총을 받거나, 질책 당함.

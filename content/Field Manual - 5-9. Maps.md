@@ -67,19 +67,19 @@
 마탑들은 실류가 신전이 있는 10 층을 제외하면 여러 곳에 자리 잡고 있으나, 결국에는 하나로 연결되는 기묘한 구조를 갖고 있다. 10 층에는 실류가 신전이라 칭해진 마탑 하나만 있다. 마왕룡을 물리칠 수 있는 수단이 되는 4 개의 왕관은 마탑에서 찾을 수 있을 것이다.
 
 >[!grid|55]
->![[tower1.webp]]
->![[tower2.webp]]
->![[tower3.webp]]
->![[tower4.webp]]
->![[tower5.webp]]
+>![[f5e/tower1.webp]]
+>![[f5e/tower2.webp]]
+>![[f5e/tower3.webp]]
+>![[f5e/tower4.webp]]
+>![[f5e/tower5.webp]]
 #### 1 ~ 5 층 (Level 1 ~ 5)
 
 >[!grid|55]
->![[tower6.webp]]
->![[tower7.webp]]
->![[tower8.webp]]
->![[tower9.webp]]
->![[tower10.webp]]
+>![[f5e/tower6.webp]]
+>![[f5e/tower7.webp]]
+>![[f5e/tower8.webp]]
+>![[f5e/tower9.webp]]
+>![[f5e/tower10.webp]]
 #### 6 ~ 10 층 (Level 6 ~ 10)
 - 7 층의 탑들은 대부분이 텅 비어 있잖아. 되게 불길하고 수상해 보이겠다. - 아잘리
 - 그러니까. 이런 데에서 갑자기 마물들과 마주하면 크게 놀라겠지. - 아르산
