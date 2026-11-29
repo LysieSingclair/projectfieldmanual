@@ -58,9 +58,9 @@
 
 #### [[Field Manual - 5-5. Spells|5. 마법]]
 
-#### [[Field Manual - 5-6. Monster (1F - 5F)|6. 몬스터 (1 층 ~ 5 층)]]
+#### [[Field Manual - 5-6. Monsters (1F - 5F)|6. 몬스터 (1 층 ~ 5 층)]]
 
-#### [[Field Manual - 5-7. Monster (6F - 8F)|7. 몬스터 (6 층 ~ 8 층)]]
+#### [[Field Manual - 5-7. Monsters (6F - 8F)|7. 몬스터 (6 층 ~ 8 층)]]
 
 #### [[Field Manual - 5-8. Monsters (9F - 10F)|8. 몬스터 (9 층 ~ 10 층)]]
 
