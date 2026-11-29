@@ -58,5 +58,5 @@ date: 2026-11-22
 
 #### [[Field Manual - 5. Xanadu|5. 자나두 편]]
 
-#### [[Field Manual - 6. Esterior|6. 에스테리어 편 (추가 예정)]]
+#### [[Field Manual - 6. Esterior|6. 에스테리어 편]]
 
