@@ -1,5 +1,25 @@
 ---
 title: PROJECT FIELD MANUAL
+description: 스타크래프트 II 야전교범의 콘텐츠 형식으로 다양한 세계관에 관한 것들에 대한 이야기들을 풀어보고자 합니다. :)
+tags:
+    - digitalgarden
+    - fieldmanual
+    - universalcentury
+    - macross
+    - superrobotwars
+    - xanadu
+    - ys
+    - 야전교범
+    - 우주세기
+    - 마크로스
+    - 슈퍼로봇대전
+    - 제나두
+    - 이스
+    - 宇宙世紀
+    - マクロス
+    - スーパーロボット大戦
+    - ザナドゥ
+    - イース
 date: 2026-11-22
 ---
 
