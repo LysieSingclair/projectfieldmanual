@@ -30,14 +30,14 @@
 미드크리드 <u>전</u> 대통령은
 - 으휴...... - 연방군 병사
 
-이후, 외계인들로부터 지구를 수호하기 위한 '이지스 계획 (Project Aegis)' 을 제창하였으나, ~~비상~~ 쿠데타로 인해 좌절되고 말았으며, 미드클리드와 연줄이 있던 인사들도 실각되고 말았다.
+이후, 외계인들로부터 지구를 수호하기 위한 '이지스 계획 (Project Aegis)' 을 제창하였으나, ~~비상~~ 쿠데타로 인해 좌절되고 말았으며, 미드크리드와 연줄이 있던 인사들도 실각되고 말았다.
 
 ~~**asdlkhgoikjwdhviohvbiosd bnsdj bnev j vjkesnbdjkvhsdjokfnhv jklebnsjv kebdjkbnvaejklvnkjldsb nkjlvsdnkjlbvn dkslf nbkljdsfbvjklebvdjkbndsklvnjdskl bnkldsbnvkjl snbvkjlsdnaklvnsdklvndsklvbjnekldvjnkleankjlvnbwjkd vjkea vjknewdkjlvneaklvnwkdlvnklweb vjkweb vjkewqbnfkhwjklvbedjkvbjksvbkjwqvhjkwehvkledfvhkefdjvkledfjvklefjvkefnvje dvjn wrnjvbeljvlewjkvplwdkcpeokvbewmkfnklwejcpwovp-uejvhioj23bfio3vhfiopvhwopklvnwjdkvklwnvkwedjv**~~
 
 - 여기 왜 이래? 거의 찢겨져 있잖아! - 아잘리
 - 병사들이 화를 내서 지운 것 같아. 쿠데타에 '비상' 이란 말을 붙여놓은 것도 심상치 않아. - 아르산
 
-'봉인 전쟁' 이후, 미드클리드에게 복직 요청이 많이 들어왔으나, 그는 복직을 거부했으며, 그 대신 해럴드 (Harold) 대통령이 그의 의지를 이어받아, 지구권 평화를 위해 노력하고 있다.
+'봉인 전쟁' 이후, 미드크리드에게 복직 요청이 많이 들어왔으나, 그는 복직을 거부했으며, 그 대신 해럴드 (Harold) 대통령이 그의 의지를 이어받아, 지구권 평화를 위해 노력하고 있다.
 - 어디 한 번, 두고 보자고. - 연방군 병사
 
 ## 미티어 3 (Meteor 3)
