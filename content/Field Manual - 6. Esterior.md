@@ -35,7 +35,7 @@
 ---
 
 >[!center100]
->![[ys.webp]]
+>![[f6a/ys.webp]]
 **~~정예~~ (그냥) 모험가들을 위한 섬 안내서**
 **(THE GUIDE FOR THE ~~ELITE~~ ADVENTURERS)**
 
