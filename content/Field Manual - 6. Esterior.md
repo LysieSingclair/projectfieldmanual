@@ -57,9 +57,11 @@
 
 #### [[Field Manual - 6-7. Devils|7. 악마들]]
 
-#### 8. 열전 (일반인)
+#### [[Field Manual - 6-8. Biographies (Ordinaries)|8. 열전 (일반인)]]
 
-#### 9. 열전 (주요 인물)
+#### [[Field Manual - 6-9. Biographies (Major Persons)|9. 열전 (주요 인물)]]
+
+##### [[Field Manual - 6-9'. Biography of Evil|9'. 악인전]]
 
 #### 10. 고대 왕국 이스
 

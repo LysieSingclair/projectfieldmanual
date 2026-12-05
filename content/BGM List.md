@@ -62,7 +62,8 @@ BGM List
 |6-5|Dreaming|Ys Eternal (MIDI, Arachno)
 |6-6|Darm Tower|Ys Dramatic Concert|
 |6-7|Holders of Power|Ys Complete|
-|6-8|||
-|6-9|||
+|6-8|Goban's Theme|Ys Dramatic Concert|
+|6-9|The People of Minea|Ys Dramatic Concert|
+|6-9'|Dalk Fakt|Ys Dramatic Concert|
 |6-10|||
 |6-11|||
