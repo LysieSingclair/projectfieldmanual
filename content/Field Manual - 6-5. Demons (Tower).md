@@ -132,6 +132,9 @@
 침입자가 나타나면 처분하라는 명령을 받은 개체들이다.
 - **로봇의 일종 아님?** - 아잘리
 
+> 흐음, 이 녀석도 ['모노 아이'](https://www.google.com/search?q=zaku&ie=UTF-8) [로군.](https://www.google.com/search?q=gouf&sxsrf=AKL5yDha_53PpYf2DJr2F5ZCXhH9cAX4cg%3A1796431926028) [아주 좋은 녀석이야~](https://www.google.com/search?q=gundam+dom&sxsrf=AKL5yDiGBjc4R20dBVq1SQCk_R-haiJpUA%3A1796431940091) - 미네아 시민 '리들리'
+>- 대체 뭔 소리를 하려고...... - 아잘리
+
 라도 별탑을 지키는 역할을 맡고 있다.
 - 살아있는 갑옷 정도라서 그런지, **지능은 좀 떨어져서 의외로 쉽게 처치할 수 있음.** - 도적
 
