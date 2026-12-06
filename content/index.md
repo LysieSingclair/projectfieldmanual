@@ -8,6 +8,7 @@ tags:
     - universalcentury
     - macross
     - superrobotwars
+    - mightandmagic
     - xanadu
     - ys
     - 야전교범
@@ -15,6 +16,7 @@ tags:
     - 우주세기
     - 마크로스
     - 슈퍼로봇대전
+    - 마이트앤매직
     - 제나두
     - 이스
     - ガンダム
@@ -60,4 +62,4 @@ date: 2026-11-22
 
 #### [[Field Manual - 6. Esterior|6. 에스테리어 편]]
 
-#### 7. 고대 왕국 이스 편
+#### [[Field Manual - 7. Ancient Land of Ys|7. 고대 왕국 이스 편 (작성 중)]]

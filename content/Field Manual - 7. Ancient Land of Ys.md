@@ -26,6 +26,8 @@
 
 ---
 
+![[ys2-art.webp]]
+
 **~~정예~~ (그냥) 모험가들을 위한 고대 왕국 안내서**
 **(THE GUIDE FOR THE ~~ELITE~~ ADVENTURERS)**
 
@@ -33,7 +35,7 @@
 
 ## 목차
 
-#### 1. 주요 지역
+#### [[Field Manual - 7-1. Main Areas|1. 주요 지역]]
 
 #### 2. 장비품
 
