@@ -60,10 +60,10 @@ BGM List
 |6-3|Preface of Something|Ys Dramatic Concert|
 |6-4|First Step Towards Wars|Ys Eternal|
 |6-5|Dreaming|Ys Eternal (MIDI, Arachno)
-|6-6|Darm Tower|Ys Dramatic Concert|
+|6-6|Dahm Tower|Ys Dramatic Concert|
 |6-7|Holders of Power|Ys Complete|
 |6-8|Goban's Theme|Ys Dramatic Concert|
 |6-9|The People of Minea|Ys Dramatic Concert|
 |6-9'|Dalk Fakt|Ys Dramatic Concert|
-|6-10|||
-|6-11|||
+|6-10|Feena!|Ys Dramatic Concert|
+|6-11|Feena's Thoughts|Ys Dramatic Concert|

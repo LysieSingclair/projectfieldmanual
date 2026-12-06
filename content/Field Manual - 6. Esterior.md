@@ -65,4 +65,4 @@
 
 #### [[Field Manual - 6-10. Ancient Land of Ys|10. 고대 왕국 이스]]
 
-#### 11. 이스의 책
+#### [[Field Manual - 6-11. The Books of Ys|11. 이스의 책]]

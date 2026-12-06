@@ -435,12 +435,12 @@ Luna Ordinis / Libertatis
 
 ### 이스의 책 (The Books of Ys, Τα Βιβλία του Υς, Chartæ Ysi)
 이스의 신관들이 저술하여, 지상에 남겼다고 알려진 책들. 모두 6 권으로 각 권마다 신관 (혹은 그 자손들) 이 저술하였다고 알려졌었다. 이들의 이름은 신관의 이름에서 유래하고 있다.
-- 하달의 장 (The Chapter of Hadal, Ο Χάρτης του Άδάλ, Charta Hadali)
+- 하달의 장 (The Chapter of Hadal, Ο Χάρτης του Άδάλου, Charta Hadali)
 - 토바의 장 (The Chapter of Tovah, Ο Χάρτης του Τοβα, Charta Tovæ)
 - 다비의 장 (The Chapter of Dabi, Ο Χάρτης του Δαβι, Charta Dabii)
 - 메사의 장 (The Chapter of Messa, Ο Χάρτης του Μεσσα, Charta Messæ)
 - 젬마의 장 (The Chapter of Gemma, Ο Χάρτης του Γεμμα, Charta Gemmæ)
-- 팍트의 장 (The Chapter of Fakt, Ο Χάρτης του Φακτ, Charta Facti)
+- 팍트의 장 (The Chapter of Fakt, Ο Χάρτης του Φακτου, Charta Facti)
 
 > 그런데 공개된 내용을 보니, **그런 것치고 이상하게 한 사람이 쓴 것 같은 느낌이 들더라.** - 아잘리
 >- **나도. 다른 사람이 쓴 글은 글 쓰는 방식에서 서로 차이가 심할 텐데, 그런 느낌이 너무 없어.** - 아르산
