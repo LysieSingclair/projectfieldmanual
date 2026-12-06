@@ -63,6 +63,6 @@
 
 ##### [[Field Manual - 6-9'. Biography of Evil|9'. 악인전]]
 
-#### 10. 고대 왕국 이스
+#### [[Field Manual - 6-10. Ancient Land of Ys|10. 고대 왕국 이스]]
 
 #### 11. 이스의 책
