@@ -58,6 +58,7 @@ BGM List
 |6-1|Ys|Ys Dramatic Concert|
 |6-2|From the Town of Minea|Ys Dramatic Concert|
 |6-3|Preface of Something|Ys Dramatic Concert|
+|6-3'|Dogi's Theme|Ys Dramatic Concert|
 |6-4|First Step Towards Wars|Ys Eternal|
 |6-5|Dreaming|Ys Eternal (MIDI, Arachno)
 |6-6|Dahm Tower|Ys Dramatic Concert|

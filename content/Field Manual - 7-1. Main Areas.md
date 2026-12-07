@@ -1,5 +1,3 @@
-Field Manual - 7-1. Main Areas
-
 **[[Field Manual - 7. Ancient Land of Ys|목차로 돌아가기]]**
 
 ---

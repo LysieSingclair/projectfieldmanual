@@ -49,6 +49,8 @@
 
 #### [[Field Manual - 6-3. Inventory|3. 주요 물품]]
 
+##### [[Field Manual - 6-3'. Inventory List|3'. 물품 목록]]
+
 #### [[Field Manual - 6-4. Demons (Plains, Temple, Mines)|4. 마물들 (초원, 신전, 광산)]]
 
 #### [[Field Manual - 6-5. Demons (Tower)|5. 마물들 (탑)]]
