@@ -37,7 +37,7 @@
 
 #### [[Field Manual - 7-1. Main Areas|1. 주요 지역]]
 
-#### 2. 장비품
+#### [[Field Manual - 7-2. Equipments|2. 장비품]]
 
 #### 3. 물품들
 

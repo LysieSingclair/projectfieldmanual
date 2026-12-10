@@ -197,7 +197,8 @@ GM III 이후로 채용된 **신형 에너지 축전기는 메가 입자 저장 
 
 **전사자의 잔류 사념까지 흡수할 수 있으며, 그 잠재 성능은 무한에 가깝다.**
 - [그 대신, 사용자의 정신도 날려버릴 수 있는 위험한 물건이라고 들었어.](https://www.google.com/search?q=%EB%B3%84%EC%9D%B4+%EB%90%9C+%EC%B9%B4%EB%AF%B8%EC%9C%A0&ie=UTF-8) - 아르산
-- **[그립스 전쟁 당시에 벌어진 일로 인해, 위험성 문제가 있다고 지적되었으나](https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C+%EB%9D%BC%EC%9D%B4%EB%8D%94+%EB%8F%8C%EA%B2%A9&ie=UTF-8)**, [이는 특수한 상황에 의거한 일](https://www.google.com/search?q=%EC%B9%B4%EB%AF%B8%EC%9C%A0+%EB%B9%84%EB%8B%A8&ie=UTF-8)로 판명되었으며, 이후, 제식 모빌 슈트에도 사용되었다.
+
+**[그립스 전쟁 당시에 벌어진 일로 인해, 위험성 문제가 있다고 지적되었으나](https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C+%EB%9D%BC%EC%9D%B4%EB%8D%94+%EB%8F%8C%EA%B2%A9&ie=UTF-8)**, [이는 특수한 상황에 의거한 일](https://www.google.com/search?q=%EC%B9%B4%EB%AF%B8%EC%9C%A0+%EB%B9%84%EB%8B%A8&ie=UTF-8)로 판명되었으며, 이후, 제식 모빌 슈트에도 사용되었다.
 - 그래서 이 무렵, 모빌 슈트 운용 지시 사항에 **'감정에 너무 휘둘리지 말 것'** 이란 게 있었지. - 연방군 병사
 
 바이오 센서의 이념은 사이코프레임으로도 이어진 것으로 보인다.
