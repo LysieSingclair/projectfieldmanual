@@ -37,7 +37,7 @@
 
 #### [[Field Manual - 7-1. Main Areas|1. 주요 지역]]
 
-#### [[Field Manual - 7-2. Equipments|2. 장비품]]
+#### [[Field Manual - 7-2. Equipments and Magics|2. 장비품 및 마법]]
 
 #### 3. 물품들
 
