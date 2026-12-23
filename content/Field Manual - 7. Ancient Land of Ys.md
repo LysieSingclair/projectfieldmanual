@@ -39,7 +39,9 @@
 
 #### [[Field Manual - 7-2. Equipments and Magics|2. 장비품 및 마법]]
 
-#### 3. 물품들
+#### [[Field Manual - 7-3. Inventory|3. 물품들]]
+
+##### [[Field Manual - 7-3'. Inventory List|3'. 물품 목록]]
 
 #### 4. 마물들 (문도리아, 톨, 라스티니)
 
