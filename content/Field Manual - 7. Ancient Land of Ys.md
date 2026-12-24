@@ -43,7 +43,7 @@
 
 ##### [[Field Manual - 7-3'. Inventory List|3'. 물품 목록]]
 
-#### 4. 마물들 (문도리아, 톨, 라스티니)
+#### [[Field Manual - 7-4. Demons (Moondoria, Toal, Rastinee)|4. 마물들 (문도리아, 톨, 라스티니)]]
 
 #### 5. 마물들 (놀티아, 번드블레스)
 
