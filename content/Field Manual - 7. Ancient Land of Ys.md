@@ -51,7 +51,7 @@
 
 #### [[Field Manual - 7-7. Demons (Main Area of Palace of Salmon)|7. 마물들 (살몬 신전 본관)]]
 
-#### 8. 지도
+#### [[Field Manual - 7-8. Maps|8. 지도]]
 
 #### 9. 악마들
 
