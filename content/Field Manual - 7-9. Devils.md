@@ -13,24 +13,27 @@
 >[!center100]
 >![[boss1.webp]]
 >![[boss1r.webp]]
-### 벨라건더 (Velagunder)
-- **그리크 : Βελαγουνδερος**
+### 벨러건더 (Velagunder)
+- **그리크 : Βελαγουνδερος / Βεραγουνδερος**
+- **로믄 : Velagunder / Beragunder**
 
 >[!center100]
 >![[boss2.webp]]
 >![[boss2r.webp]]
 ### 티알마스 / 티알마트 (Tyalmath)
 - **그리크 : Τιαμαθος**
+- **로믄 : Tiamathos**
 
 >[!center100]
 >![[boss3.webp]]
 >![[boss3r.webp]]
 ### 겔랄디 (Gelaldy)
 - **그리크 : Γελαδιος?**
-- **로믄 : Geradius?**
+- **로믄 : Geladius?**
 
 >[!center100]
 >![[boss4.webp]]
 >![[boss4r.webp]]
 ### 드루가 (Drugar)
 - **그리크 : Δρουγα**
+- **로믄 : Druga**
