@@ -154,7 +154,7 @@
 >![[paimon.webp]]
 
 또 다른 세계의 [파이몬 (Paimon)](https://infernax.fandom.com/wiki/Paimon_True_Form?file=Paimon+True+Form+Sprite.png) 이란 악마의 습성과 통하는 바가 있다. **그러나, 이들이 낳는 알들은 실제로 부화해서 새끼 거미 류로 태어난다는 중대한 차이점이 있기도 하다.**
-- 어? 파이몬이라면 그 여자애 아니었어? - 리들리
+- 어? 파이몬이라면 [그 여자애](https://genshin-impact.fandom.com/wiki/Paimon) 아니었어? - 리들리
 - 그래, 암컷이란 공통점은 있긴 하겠네.... - 마을 주민
 
 아돌이 모험을 하면서 최초로 마주한 **암컷** 적대자라 할 수 있을 것이다.
