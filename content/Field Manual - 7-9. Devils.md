@@ -132,7 +132,7 @@
 >[!center100]
 >![[boss4.webp]]
 >![[boss4r.webp]]
-### 드루가 (Drugar)
+### 😠 드루가 (Drugar)
 - **그리크 : Δρουγα**
 - **로믄 : Druga**
 
