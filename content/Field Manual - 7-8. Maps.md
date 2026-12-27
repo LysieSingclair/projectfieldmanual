@@ -192,15 +192,4 @@
 
 ![[goddesses-palace.webp]]
 
-### 신전 지하 (The Underpass)
-![[the-underpass.webp]]
-
-### 고대 왕국 중심부 (Core of Ancient Ys)
->[!grid|1]
->![[core-1.webp]]
-
-![[core-2.webp]]
-
-![[core-3.webp]]
-
 [^1]: 출처 - https://falcom.wiki/wiki/Ys_I/Areas
