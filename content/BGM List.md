@@ -67,4 +67,15 @@ BGM List
 |6-9|The People of Minea|Ys Dramatic Concert|
 |6-9'|Dalk Fakt|Ys Dramatic Concert|
 |6-10|Feena!|Ys Dramatic Concert|
-|6-11|Feena's Thoughts|Ys Dramatic Concert|
+|7-1|Too Full With Love|Ys II Super Arrange Version|
+|7-2|Ruins of Moondoria|Ys II Chronicle|
+|7-3|Feel Blue|Ys II Chronicle|
+|7-3'|May I Help You?|Ys II (PC-88)|
+|7-4|Noble District of Toal|Ys II Chronicle|
+|7-5|Iceridge of Noltia|Ys Musics of Ancient and Modern Times|
+|7-6|Palace of Salmon|Ys II Chronicle|
+|7-7|Palace of Salmon|Ys II Eternal (SC-88Pro)|
+|7-8|Subterranean Canal|Ys Musics of Ancient and Modern Times|
+|7-9|Protectors|Ys II Renewal|
+|7-10|Fleeting Love|Ys Healing|
+|7-11|Rainbow Eyes|Ys Healing|
