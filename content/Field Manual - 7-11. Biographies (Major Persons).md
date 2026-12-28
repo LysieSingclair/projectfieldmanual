@@ -48,6 +48,12 @@
 
 #### 키스 팍트 (Keith Fakt)
 
+#### 카일 (Kyle)
+
+#### 보리스 (Boris)
+
+#### 에드 (Ed)
+
 ### 신관들 (Apostles)
 
 #### 하달 (Hadal)
