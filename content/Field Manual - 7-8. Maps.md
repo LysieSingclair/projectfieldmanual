@@ -121,6 +121,41 @@
 
 ![[burnedbless-8.webp]]
 
+#### 용암 군락 지대 쪽
+
+![[burnedbless-9.webp]]
+
+![[burnedbless-10.webp]] 
+
+![[burnedbless-11.webp]]
+
+![[burnedbless-c3.webp]]
+
+![[burnedbless-12.webp]]
+
+![[burnedbless-c4.webp]]
+
+#### 용암 군락 지대 북쪽 너머
+
+![[burnedbless-13.webp]]
+
+![[burnedbless-c5.webp]]
+
+![[burnedbless-14.webp]]
+
+#### 심부
+
+![[burnedbless-d.webp]]
+
+![[burnedbless-d1.webp]]
+
+![[burnedbless-c6.webp]]
+
+#### 라미아 쪽 동굴
+
+>[!center50]
+>![[burnedbless-d2.webp]]
+
 ### 살몬 신전 (Palace of Salmon)
 신전의 구조는 마물들에 의해 점령되었을 때, 마물들이 사라진 이후에도 크게 달라진 것은 없다.
 
