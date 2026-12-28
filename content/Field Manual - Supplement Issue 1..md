@@ -16,12 +16,12 @@
 
 ## 목차
 
-#### [[Field Manual - S1-1. Universal Century|1. 우주세기]]
+### [[Field Manual - S1-1. Universal Century|1. 우주세기]]
 
-#### [[Field Manual - S1-2. Macross City|2. 마크로스 시티]]
+### [[Field Manual - S1-2. Macross City|2. 마크로스 시티]]
 
-#### [[Field Manual - S1-3. Terra Federation|3. 신서력 지구연방]]
+### [[Field Manual - S1-3. Terra Federation|3. 신서력 지구연방]]
 
-#### [[Field Manual - S1-4. Planet Enroth|4. 엔로스 행성계]]
+### [[Field Manual - S1-4. Planet Enroth|4. 엔로스 행성계]]
 
-#### [[Field Manual - S1-X. Mentioned|(보너스) 언급된 사람들, 기타]]
+### [[Field Manual - S1-X. Mentioned|(보너스) 언급된 사람들, 기타]]

@@ -27,23 +27,22 @@
 
 ## 목차
 
-#### [[Field Manual - 4-1. Overview|1. 개관]]
+### [[Field Manual - 4-1. Overview|1. 개관]]
 
-#### [[Field Manual - 4-2. Towns and Cities|2. 주요 마을, 도시]]
+### [[Field Manual - 4-2. Towns and Cities|2. 주요 마을, 도시]]
 
-##### [[Field Manual - 4-2b. Main Tutors|2'. 주요 교관들]]
+#### [[Field Manual - 4-2b. Main Tutors|2'. 주요 교관들]]
 
-#### [[Field Manual - 4-3. Monsters|3. 몬스터들]]
+### [[Field Manual - 4-3. Monsters|3. 몬스터들]]
 
-#### [[Field Manual - 4-4. Arms, Skills, Temples|4. 무기, 기술, 사원]]
+### [[Field Manual - 4-4. Arms, Skills, Temples|4. 무기, 기술, 사원]]
 
-#### [[Field Manual - 4-5. Spells|5. 마법]]
+### [[Field Manual - 4-5. Spells|5. 마법]]
 
-##### [[Field Manual - 4-5b. Features of the Spells|5'. 마법 특성 정리]]
+#### [[Field Manual - 4-5b. Features of the Spells|5'. 마법 특성 정리]]
 
-#### [[Field Manual - 4-6. History of Enroth|6. 엔로스의 역사, 열전]]
+### [[Field Manual - 4-6. History of Enroth|6. 엔로스의 역사, 열전]]
 
-#### [[Field Manual - 4-7. Oracle's Quest|7. 신탁의 임무]]
+### [[Field Manual - 4-7. Oracle's Quest|7. 신탁의 임무]]
 
-#### [[Field Manual - 4-8. Appendices|8. 부록]]
-
+### [[Field Manual - 4-8. Appendices|8. 부록]]

@@ -43,28 +43,28 @@
 
 ## 목차
 
-#### [[Field Manual - 6-1. Main Areas|1. 주요 지역]]
+### [[Field Manual - 6-1. Main Areas|1. 주요 지역]]
 
-#### [[Field Manual - 6-2. Equipments|2. 장비품]]
+### [[Field Manual - 6-2. Equipments|2. 장비품]]
 
-#### [[Field Manual - 6-3. Inventory|3. 주요 물품]]
+### [[Field Manual - 6-3. Inventory|3. 주요 물품]]
 
-##### [[Field Manual - 6-3'. Inventory List|3'. 물품 목록]]
+#### [[Field Manual - 6-3'. Inventory List|3'. 물품 목록]]
 
-#### [[Field Manual - 6-4. Demons (Plains, Temple, Mines)|4. 마물들 (초원, 신전, 광산)]]
+### [[Field Manual - 6-4. Demons (Plains, Temple, Mines)|4. 마물들 (초원, 신전, 광산)]]
 
-#### [[Field Manual - 6-5. Demons (Tower)|5. 마물들 (탑)]]
+### [[Field Manual - 6-5. Demons (Tower)|5. 마물들 (탑)]]
 
-#### [[Field Manual - 6-6. Maps|6. 지도]]
+### [[Field Manual - 6-6. Maps|6. 지도]]
 
-#### [[Field Manual - 6-7. Devils|7. 악마들]]
+### [[Field Manual - 6-7. Devils|7. 악마들]]
 
-#### [[Field Manual - 6-8. Biographies (Ordinaries)|8. 열전 (일반인)]]
+### [[Field Manual - 6-8. Biographies (Ordinaries)|8. 열전 (일반인)]]
 
-#### [[Field Manual - 6-9. Biographies (Major Persons)|9. 열전 (주요 인물)]]
+### [[Field Manual - 6-9. Biographies (Major Persons)|9. 열전 (주요 인물)]]
 
-##### [[Field Manual - 6-9'. Biography of Evil|9'. 악인전]]
+#### [[Field Manual - 6-9'. Biography of Evil|9'. 악인전]]
 
-#### [[Field Manual - 6-10. Ancient Land of Ys|10. 고대 왕국 이스]]
+### [[Field Manual - 6-10. Ancient Land of Ys|10. 고대 왕국 이스]]
 
-#### [[Field Manual - 6-11. The Books of Ys|11. 이스의 책]]
+### [[Field Manual - 6-11. The Books of Ys|11. 이스의 책]]

@@ -25,38 +25,38 @@
 
 ## 목차
 
-#### [[Field Manual - 3-1. Opening|1. 개막]]
+### [[Field Manual - 3-1. Opening|1. 개막]]
 
-#### [[Field Manual - 3-2. Personal Troopers|2. 퍼스널 트루퍼]]
+### [[Field Manual - 3-2. Personal Troopers|2. 퍼스널 트루퍼]]
 
-#### [[Field Manual - 3-3. Armored Modules and Super Robots|3. 아머드 모듈, 특기]]
+### [[Field Manual - 3-3. Armored Modules and Super Robots|3. 아머드 모듈, 특기]]
 
-#### [[Field Manual - 3-4. ATX, SRX|4. ATX, SRX 계획 관련]]
+### [[Field Manual - 3-4. ATX, SRX|4. ATX, SRX 계획 관련]]
 
-#### [[Field Manual - 3-5. Advanced, Customized, Changed and Pararell|5. 개량기, 전용기, 변종 및 평행세계 병기군]]
+### [[Field Manual - 3-5. Advanced, Customized, Changed and Pararell|5. 개량기, 전용기, 변종 및 평행세계 병기군]]
 
-#### [[Field Manual - 3-6. DGG Series and Others|6. 다이내믹 제너럴 가디언즈, 기타]]
+### [[Field Manual - 3-6. DGG Series and Others|6. 다이내믹 제너럴 가디언즈, 기타]]
 
-#### [[Field Manual - 3-7. Weapons, Technics|7. 무기 및 기술]]
+### [[Field Manual - 3-7. Weapons, Technics|7. 무기 및 기술]]
 
-#### [[Field Manual - 3-8. Biographies (Terra Federation)|8. 열전 (지구 연방)]]
+### [[Field Manual - 3-8. Biographies (Terra Federation)|8. 열전 (지구 연방)]]
 
-#### [[Field Manual - 3-9. Biographies (DC, Aerogaters)|9. 열전 (디바인 크루세이더즈, 에어로게이터)]]
+### [[Field Manual - 3-9. Biographies (DC, Aerogaters)|9. 열전 (디바인 크루세이더즈, 에어로게이터)]]
 
-#### [[Field Manual - 3-10. Biographies (Neue DC, Earth Cradle, Shadow Mirror)|10. 열전 (노이에 DC, 어스크레이들, 섀도우 미러)]]
+### [[Field Manual - 3-10. Biographies (Neue DC, Earth Cradle, Shadow Mirror)|10. 열전 (노이에 DC, 어스크레이들, 섀도우 미러)]]
 
-#### [[Field Manual - 3-11. Biographies (Tsentr Project, Isurugi)|11. 열전 (첸트르 프로젝트, 이스루기 중공업)]]
+### [[Field Manual - 3-11. Biographies (Tsentr Project, Isurugi)|11. 열전 (첸트르 프로젝트, 이스루기 중공업)]]
 
-#### [[Field Manual - 3-12. Biographies (Einst, Dark Brain, Idearants)|12. 열전 (아인스트, 다크브레인, 이데아란츠)]]
+### [[Field Manual - 3-12. Biographies (Einst, Dark Brain, Idearants)|12. 열전 (아인스트, 다크브레인, 이데아란츠)]]
 
-#### [[Field Manual - 3-13. Biographies (Zovorg, Ruina)|13. 열전 (조보크 성간연합, 루이나)]]
+### [[Field Manual - 3-13. Biographies (Zovorg, Ruina)|13. 열전 (조보크 성간연합, 루이나)]]
 
-#### [[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|14. 열전 (초기인, 바랄)]]
+### [[Field Manual - 3-14. Biographies (Chaojiren-Choukijin, Baral)|14. 열전 (초기인, 바랄)]]
 
-#### [[Field Manual - 3-15. Biographies (Ra Geas)|15. 열전 (라 기아스)]]
+### [[Field Manual - 3-15. Biographies (Ra Geas)|15. 열전 (라 기아스)]]
 
-#### [[Field Manual - 3-16. Biographies of Traitors|16. 반역 열전]]
+### [[Field Manual - 3-16. Biographies of Traitors|16. 반역 열전]]
 
-#### [[Field Manual - 3-17. The Steel Dragon|17. 강룡 전대]]
+### [[Field Manual - 3-17. The Steel Dragon|17. 강룡 전대]]
 
-#### [[Field Manual - 3-18. Asakusa, Closing|18. 아사쿠사, 맺음]]
+### [[Field Manual - 3-18. Asakusa, Closing|18. 아사쿠사, 맺음]]

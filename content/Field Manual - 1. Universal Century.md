@@ -17,12 +17,12 @@
 
 ## 목차
 
-#### [[Field Manual - 1-1. Nations, Mobile Suits|1. 국가, 세력, 모빌 슈트]]
+### [[Field Manual - 1-1. Nations, Mobile Suits|1. 국가, 세력, 모빌 슈트]]
 
-#### [[Field Manual - 1-2. Mobile Armors|2. 모빌 아머]]
+### [[Field Manual - 1-2. Mobile Armors|2. 모빌 아머]]
 
-#### [[Field Manual - 1-3. Technics|3. 기술]]
+### [[Field Manual - 1-3. Technics|3. 기술]]
 
-#### [[Field Manual - 1-4. Biographics and Others|4. 인물 열전 및 기타]]
+### [[Field Manual - 1-4. Biographics and Others|4. 인물 열전 및 기타]]
 
 ---

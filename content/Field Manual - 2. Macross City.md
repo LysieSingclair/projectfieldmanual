@@ -14,8 +14,8 @@
 
 ## 목차
 
-#### [[Field Manual - 2-1. Macross|1. 마크로스 및 기반 기술]]
+### [[Field Manual - 2-1. Macross|1. 마크로스 및 기반 기술]]
 
-#### [[Field Manual - 2-2. Variable Fighters|2. 가변 전투기]]
+### [[Field Manual - 2-2. Variable Fighters|2. 가변 전투기]]
 
-#### [[Field Manual - 2-3. Biographies and History|3. 인물 열전 및 역사]]
+### [[Field Manual - 2-3. Biographies and History|3. 인물 열전 및 역사]]
