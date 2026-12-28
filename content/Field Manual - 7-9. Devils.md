@@ -37,7 +37,7 @@
 눈 이외에는 마법으로도 피해를 입힐 수 없다고 알려졌다.
 - 강한 항마력을 가지도록 제작된 골렘 류도 눈이나 입 같은 특정 부분은 그러하지 못해서, 거기에 타격을 받고 쓰러지거나 붕괴되는 경우가 꽤 있지. - 드벨파 족 모험가
 
-[이스의 역사를 소재로 삼은 어느 민담](https://www.google.com/search?q=ys+ii+ova&ie=UTF-8)에서는 사람을 다암의 제물로 바치는 행위를 일삼는, 로브를 갖춰 입은 인간의 모습으로 위장한 흉악한 악마로 묘사된 적이 있다. 그 모습이 **[펠가나에 출몰했던 듈란 (Dularn) 과 닮았고,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6auyeKv61_-YK2qgNPcrHEFmIWkllNCYN9ECreVJz77Ewkef09QNgrDZm&s=10) 그 역시 티그레이 (Tigray) 채석장에서 발견되었기에,** 민담의 저자가 듈란의 일화와 혼동하며, 그런 이야기를 지어낸 것으로 추정된다.
+[이스의 역사를 소재로 삼은 어느 민담](https://www.google.com/search?q=ys+ii+ova&ie=UTF-8)에서는 사람을 다암의 제물로 바치는 행위를 일삼는, 로브를 갖춰 입은 인간의 모습으로 위장한 흉악한 악마로 묘사된 적이 있다. 그 모습이 **[펠가나에 출몰했던 듈란 (Dularn) 과 닮았고,](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6auyeKv61_-YK2qgNPcrHEFmIWkllNCYN9ECreVJz77Ewkef09QNgrDZm&s=10) 그 역시 광산 (티그레이 (Tigray) 채석장) 에서 발견되었기에,** 민담의 저자가 듈란의 일화와 혼동하며, 그런 이야기를 지어낸 것으로 추정된다.
 - 설화는 이래저래 혼동되기 쉬워. 제대로 기록된 역사가 필요한 이유지. - 알비오니언 관측사
 
 이름의 유래에 관하여 : 이름 자체는 그리크, 로믄 어에서 유래된 것은 아닌 것으로 보이며, 오벨리아 (Obelia) 를 위시한 북방 지역 (Nordics) 의 언어에서 유래된 것으로 추정하고 있다. '산' 을 뜻하는 berg 와 '전쟁' 을 뜻하는 gundr, 그리고 '하는 자' 를 의미하는 '-er' 가 로 구성된 명칭일 것이다.
