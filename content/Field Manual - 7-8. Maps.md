@@ -66,7 +66,7 @@
 >![[the-basement.webp]]
 <br>
 
-#### 성소의 회랑 (The Corridor)
+#### 성역의 회랑 (The Corridor)
 >[!center15]
 >![[toal-6.webp]]
 <br>
