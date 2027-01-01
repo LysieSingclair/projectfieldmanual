@@ -57,7 +57,7 @@
 
 ### [[Field Manual - 7-10. Biographies (Ordinaries)|10. 열전 (일반인)]]
 
-### 11. 열전 (주요 인물)
+### [[Field Manual - 7-11. Biographies (Major Persons)|11. 열전 (주요 인물)]]
 
 #### 11'. 악인전
 
