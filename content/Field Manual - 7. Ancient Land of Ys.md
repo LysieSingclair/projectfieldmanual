@@ -59,8 +59,10 @@
 
 ### [[Field Manual - 7-11. Biographies (Major Persons)|11. 열전 (주요 인물)]]
 
-#### 11'. 악인전
+#### [[Field Manual - 7-11'. Messages of Ancient Ones|11'. 고대 존재들의 전언]]
 
-### 12. 용사의 여정
+### 12. 악인전
 
-### 13. 맺음말
+### 13. 용사의 여정
+
+### 14. 맺음말
